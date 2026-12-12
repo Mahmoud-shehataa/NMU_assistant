@@ -2,7 +2,7 @@
 
 A desktop chatbot that answers questions about New Mansoura University.
 
-![The NMU Assistant window answering a question in Arabic](data/images/nmu-assistant.png)
+<img src="data/images/nmu-assistant.png" alt="The NMU Assistant window answering a question in Arabic" width="600">
 
 1. Your question is turned into a vector with `paraphrase-multilingual-MiniLM-L12-v2`, which understands
    English and Arabic.
