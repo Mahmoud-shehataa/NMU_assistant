@@ -1,0 +1,15 @@
+# The app. Tested with Python 3.9.13.
+customtkinter==5.2.2
+groq==1.0.0
+huggingface-hub==0.19.4
+numpy==1.26.2
+pandas==2.1.4
+pgvector==0.4.2
+psycopg[binary]==3.2.13
+python-dotenv==1.0.0
+sentence-transformers==2.2.2
+torch==2.1.2
+transformers==4.36.1
+
+# Tests
+pytest==8.4.2
